@@ -1,0 +1,11 @@
+{
+  "hosting": {
+    "site": "naveenmansionapp-4df32",
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}
